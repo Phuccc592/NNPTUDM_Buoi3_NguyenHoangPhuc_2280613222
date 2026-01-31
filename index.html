@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Dashboard Luxury</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Dashboard Sản phẩm</h1>
+
+        <div class="toolbar">
+            <div class="sort-box">
+                <select id="sort-select">
+                    <option value="default">🔽 Sắp xếp mặc định</option>
+                    <option value="price-asc">📈 Giá: Thấp đến Cao</option>
+                    <option value="price-desc">📉 Giá: Cao đến Thấp</option>
+                    <option value="name-asc">🔤 Tên: A - Z</option>
+                    <option value="name-desc">🔤 Tên: Z - A</option>
+                </select>
+            </div>
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Bạn đang tìm sản phẩm gì?">
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Hình ảnh</th>
+                        <th>Tên sản phẩm</th>
+                        <th>Giá</th>
+                        <th>Danh mục</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body"></tbody>
+            </table>
+        </div>
+
+        <div class="pagination-container">
+            <div class="rows-per-page">
+                <span>Số dòng: </span>
+                <select id="rows-per-page">
+                    <option value="5">5</option>
+                    <option value="10" selected>10</option>
+                    <option value="20">20</option>
+                </select>
+            </div>
+            <div class="page-controls">
+                <button id="prev-btn">← Trước</button>
+                <span id="page-info">Trang 1 / 1</span>
+                <button id="next-btn">Sau →</button>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
